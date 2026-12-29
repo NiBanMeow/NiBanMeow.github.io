@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://nibanmeow.github.io/sitemap.xml
