@@ -65,6 +65,12 @@
     header .menu a{white-space:nowrap !important}
     section{scroll-margin-top:170px}
   }
+
+  /* nav always stacked so long menu labels never clip */
+  header .nav{flex-direction:column !important;align-items:flex-start !important;gap:8px !important}
+  header .brand{white-space:nowrap !important}
+  header .menu{display:flex !important;flex-wrap:wrap !important;gap:8px 18px !important}
+  header .menu a{white-space:nowrap !important}
 </style>
 </head>
 <body>
